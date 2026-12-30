@@ -1,0 +1,15 @@
+Historical product catalog summary
+Products: 102 | Total recorded ratings: 12028
+Ben & Jerry’s: 57 products | 7954 ratings | mean product rating 4.3316 | count-weighted rating 4.3085
+Talenti: 45 products | 4074 ratings | mean product rating 4.3556 | count-weighted rating 4.3266
+Most-rated product within each brand:
+Ben & Jerry’s: Chocolate Chip Cookie Dough (983 ratings; average 4.6)
+Talenti: CARAMEL COOKIE CRUNCH GELATO (334 ratings; average 4.2)
+Example: 1,000 simulated votes among five most-rated Ben & Jerry’s products, seed 123.
+Chocolate Chip Cookie Dough: expected 309.02 | simulated 307
+Half Baked®: expected 278.84 | simulated 290
+The Tonight Dough®: expected 200.88 | simulated 197
+Americone Dream®: expected 116.32 | simulated 120
+Coffee Toffee Bar Crunch: expected 94.94 | simulated 86
+Simulation is hypothetical; weights are rating counts, not ratings scores or market share.
+Runtime: R version 4.5.2 (2025-10-31) | ggplot2 4.0.1
