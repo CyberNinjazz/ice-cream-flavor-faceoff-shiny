@@ -1,0 +1,9 @@
+# Historical product files and original course assets are local only.
+data/*
+!data/README.md
+original_coursework/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+rsconnect/
